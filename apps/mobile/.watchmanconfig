@@ -1,0 +1,6 @@
+{
+  "watchman": {
+    "fsevents": true
+  },
+  "ignore_dirs": ["node_modules", ".expo", ".git"]
+}
